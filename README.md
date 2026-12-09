@@ -76,7 +76,7 @@
 | **TLS** | Caddy с автоматическим Let's Encrypt, WebSocket из коробки. |
 | **CI/CD** | Тесты на Node 22/24, CodeQL (`security-extended`), авто-публикация образа в GHCR (Node 22 LTS), Dependabot (npm+docker+actions). Все actions закреплены за **commit-SHA** (защита от атаки через теги), `GITHUB_TOKEN` — read-only по умолчанию. |
 | **Supply chain** | SLSA build provenance каждого образа (публичный transparency log), OpenSSF Scorecard, SHA-pinned Actions, Dependabot (npm+docker+actions). |
-| **Качество** | 63 интеграционных теста (REST + WS + security + изолированная БД + проверка индексов) — в CI на каждый PR. |
+| **Качество** | 2 интеграционных smoke-блока · 107 контрольных проверок (REST + WS + security + изолированная БД + проверка индексов) — в CI на каждый PR. |
 
 ## Структура
 
@@ -89,7 +89,7 @@ backend/
   src/ws/{hub,handlers} hub соединений (Class A/B) и обработчики событий
   src/utils/logger.js   winston: JSON/pretty, ротация 14 дней, access-логи
   src/routes/           auth, rooms, messages, users, groups
-  test/smoke.js         63 интеграционных теста (REST+WS+security, изолированная БД)
+  test/smoke.js         2 интеграционных smoke-блока · 107 проверок (REST+WS+security, изолированная БД)
   prisma/               документационная схема; runtime — src/db.js
 deploy/                 Caddyfile, litestream.yml
 docs/BACKEND_SPEC.md    полная спецификация (32 консолидированных правки)
@@ -132,7 +132,7 @@ docker compose --profile backup up -d
 cd backend
 npm install
 npm start            # http://localhost:3000, сид-юзеры test/test123, alice/alice123
-npm test             # 63 теста, изолированная БД, случайный порт
+npm test             # smoke: 2 блока · 107 проверок, изолированная БД, случайный порт
 ```
 
 ## Переменные окружения
