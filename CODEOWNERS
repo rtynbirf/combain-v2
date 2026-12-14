@@ -1,0 +1,3 @@
+# CODEOWNERS тела «combain-v2» — владельцы обязательны к ревью
+*       @rtynbirf
+/.github/  @rtynbirf
