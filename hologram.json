@@ -1,8 +1,8 @@
 {
  "hologram": 1,
- "root": "2b83afd6bfce4129b86c0b4a17a1c20cdd6867da9cbb11aef8c54b0830048442",
+ "root": "f1cc592c7727bf2b54ed1be1ca99b1dffe226bba998dff6d6119ed69af44be58",
  "n": 91,
- "storage": 85,
+ "storage": 86,
  "r": 3,
  "self": {
   "name": "combain-v2",
@@ -185,7 +185,7 @@
   },
   {
    "name": "markitdown",
-   "hash": "45ce8d2f592c9021f47dce13600da787b425f2ee8f02ddf06e44b8274ef0d666"
+   "hash": "982a9bc1186ae7ec40cd7fc89a6a9beda61eafa78988cdbd75a264bf14798510"
   },
   {
    "name": "meta",
@@ -317,7 +317,7 @@
   },
   {
    "name": "ruvson-lyrics",
-   "hash": "6869ee2bf9454717d681547398309eae2aabaac224a5731566190997556d8c18"
+   "hash": "53ffbad30e64dc4e749cd3888d82fd99a6d0ff057955e8018b88e39db283ebe6"
   },
   {
    "name": "ruvson-rse2",
@@ -357,7 +357,7 @@
   },
   {
    "name": "universal-agent",
-   "hash": "39de7a4df9fd4c0d968fcfa7c332de5a32a549dd76519e15efd9092ced8feb14"
+   "hash": "0a655e7ecc66f2d28e540e7b90b6ba599045a02b835eb40bfec1c36aabe7f42e"
   },
   {
    "name": "voice-atlas-llm",
@@ -385,7 +385,7 @@
   },
   {
    "name": "markitdown",
-   "desc": "MarkItDown",
+   "desc": "MarkItDown · форк microsoft/markitdown в составе флота: витрина upstream-интеграции; Actions включены (allowed: all)",
    "lang": "Python",
    "cluster": "VAULT"
   },
@@ -397,7 +397,7 @@
   },
   {
    "name": "universal-agent",
-   "desc": "UniversalAgent (TsUA) - single-brain holistic agent: one LLM core, closed perception-action loop, four-layer memory, sandboxed tools. Pure stdlib.",
+   "desc": "Универсальный Целостный Агент (ЦУА) v0.x — историческое тело мозга; с 0.6.0 слит в polymath-multiagent/universal. Архив происхождения.",
    "lang": "Python",
    "cluster": "AGENTS"
   }
