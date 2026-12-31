@@ -7,6 +7,7 @@
   "scripts": {
     "start": "node src/index.js",
     "setup": "npm install",
+    "test:unit": "node --test test/unit/*.test.js",
     "test": "node test/smoke.js"
   },
   "engines": {

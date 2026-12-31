@@ -34,6 +34,8 @@ jobs:
           cache: npm
           cache-dependency-path: backend/package-lock.json
       - run: npm ci --ignore-scripts
+      - name: Unit tests (auth, message store, rooms/invites, WS hub — node:test, isolated DB)
+        run: npm run test:unit
       - name: Integration suite (REST + WS, isolated DB)
         run: npm test
         env:

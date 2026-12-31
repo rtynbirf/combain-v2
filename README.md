@@ -167,6 +167,9 @@ npm test             # smoke: 2 блока · 107 проверок, изолир
 - **Phase 2 ✅** — `User.deletedAt` (soft-delete/GDPR, `DELETE /users/me`), `Room.pairKey` (быстрый поиск direct-пар, O(1) по индексу), `RoomInvite` (`/rooms/:id/invites` + `/users/invites[/:id/accept|decline]` + WS-пуш `room_invited`), `jti` + revocation для JWT (logout реально отзывает токен; WS не пускает отозванные), усиление валидации username/password (3–24 `[a-zA-Z0-9_]`; 8–128, буква+цифра), лимит 500 на `messageIds` (REST+WS), `forwardFromMessageId` (провенанс всегда на первоисточник). 102/102 smoke.
 - **Phase 3a ✅** — CSP, автогенерируемая из фактического контента фронтенда (`script-src 'self'`, хэши inline-стилей и статических обработчиков через `unsafe-hashes`; динамические обработчики → делегирование data-атрибутов). 118/118 smoke.
 - **Phase 3b ✅** — метрики Prometheus: `/metrics` (HTTP счётчик + гистограмма длительности по шаблонам роутов, WS-соединения/фреймы, бизнес-счётчик сообщений, DB-гейджи).
+<!--ФОРЖ:ТЕСТ-НАБОР:НАЧАЛО-->
+- **Phase 3b+ ✅** — минимальный юнит-тест-набор ключевых модулей бэкенда (issue #38): `backend/test/unit/` на stdlib `node:test`, изолированная SQLite-БД на файл — аутентификация (подпись/проверка JWT, alg=none-подделка, отзыв jti, middleware `authRequired`), хранение сообщений (идемпотентность `clientMessageId` + unique-индекс, правка/удаление по правам, курсорная пагинация, реакции, провенанс форвардов), комнаты/инвайты/GDPR (pairKey-дедуп прямых пар, границы RoomInvite, soft-delete), транспортный хаб WS (Class A/B-доставка, обрывы сокетов, typing-таймеры). CI: этап «Unit tests» перед интеграционным smoke (Node 22/24).
+<!--ФОРЖ:ТЕСТ-НАБОР:КОНЕЦ-->
 - **Phase 3c** — E2E-шифрование: спека готова ([`docs/E2E_ADDENDUM.md`](docs/E2E_ADDENDUM.md) — ядро MLS RFC 9420, гибридный PQ-резерв, сервер = глухая почта), исполнение фазами 3c-1…3c-4.
 
 Спецификация: [`docs/BACKEND_SPEC.md`](docs/BACKEND_SPEC.md) ·

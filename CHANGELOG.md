@@ -4,6 +4,7 @@
 
 ## [Unreleased]
 ### Added
+- минимальный юнит-тест-набор ключевых модулей бэкенда (issue #38): `backend/test/unit/` на stdlib `node:test` с изолированной tmp-БД — auth (JWT-подпись/проверка, alg=none, отзыв jti, authRequired), хранение сообщений (идемпотентность clientMessageId, unique-индекс, правка/удаление по правам, курсорная пагинация, реакции, провенанс форвардов), комнаты/инвайты/GDPR (pairKey-дедуп, границы RoomInvite, soft-delete пользователя), транспортный хаб WS (Class A/B-доставка, обрывы сокетов, typing-таймеры); CI-этап «Unit tests» перед интеграционным smoke; npm-скрипт `test:unit`
 ### Changed
 ### Fixed
 
