@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": "combain-v2",
@@ -416,6 +416,12 @@
    "desc": "Универсальный Целостный Агент (ЦУА) v0.x — историческое тело мозга; с 0.6.0 слит в polymath-multiagent/universal. Архив происхождения.",
    "lang": "Python",
    "cluster": "AGENTS"
+  },
+  {
+   "name": "windows-chronicle",
+   "desc": "Полная хроника Microsoft Windows 1985-2026: все версии, боли пользователей, продвижение, рейтинг двух полюсов",
+   "lang": "Python",
+   "cluster": ""
   }
  ]
 }
